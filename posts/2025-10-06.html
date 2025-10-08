@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My first sample post</title>
+  <link rel="stylesheet" href="../assets/main.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>My first sample post</h1>
+      <div class="subtitle">Oct 06, 2025</div>
+      <nav>
+        <a href="../index.html">← Back to Home</a>
+      </nav>
+    </header>
+    <section>
+      <p>This is a sample post page. Duplicate this file for new posts and update the title/date.</p>
+      <p>You can write plain HTML or paste Markdown that you've converted to HTML.</p>
+    </section>
+    <div class="footer">© <span id="y"></span> Your Name</div>
+  </div>
+  <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+</body>
+</html>

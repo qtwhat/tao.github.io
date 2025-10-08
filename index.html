@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Your Name — Homepage</title>
+  <meta name="description" content="Personal website">
+  <link rel="stylesheet" href="assets/main.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Your Name</h1>
+      <div class="subtitle">Your Title @ Company • previously(@Org1 @Org2 @School)</div>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#resume">Resume</a>
+        <a href="#posts">Latest Posts</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <section id="about">
+      <h2>About Me</h2>
+      <p>
+        One or two short paragraphs about you. Keep it direct and human.
+        Replace this with your real bio.
+      </p>
+      <div class="card">
+        <p><strong>Tip:</strong> You can edit this page directly on GitHub or locally and push. This site is pure HTML/CSS—no build step.</p>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <ul>
+        <li><strong>Project A</strong> — one line about what you did and impact.</li>
+        <li><strong>Project B</strong> — another concise line.</li>
+      </ul>
+    </section>
+
+    <section id="resume">
+      <h2>Resume</h2>
+      <p><a href="resume.pdf">Download My Resume (PDF)</a></p>
+    </section>
+
+    <section id="posts">
+      <h2>Latest Posts</h2>
+      <ul class="posts">
+        <li>
+          <a href="posts/2025-10-06.html">My first sample post</a>
+          <small class="date">Oct 06, 2025</small>
+        </li>
+      </ul>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>Email: <a href="mailto:your.email@example.com">your.email@example.com</a></p>
+      <p>LinkedIn: <a href="https://www.linkedin.com/">@your-handle</a></p>
+    </section>
+
+    <div class="footer">© <span id="y"></span> Your Name — Powered by GitHub Pages.</div>
+  </div>
+  <script>
+    document.getElementById('y').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
